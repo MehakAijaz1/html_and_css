@@ -1,0 +1,31 @@
+.house {
+  width: 400px;
+  height: 450px;
+  background-color: lightgray;
+  color: black;
+  padding: 10px;
+}
+
+.room {
+  width: 180px;
+  height: 80px;
+  background-color: #c4e3ff;
+  margin: 10px 0;
+  padding: 5px;
+}
+
+.kitchen {
+  width: 180px;
+  height: 80px;
+  background-color: #ffd9c4;
+  margin: 10px 0;
+  padding: 5px;
+}
+
+.bathroom {
+  width: 180px;
+  height: 80px;
+  background-color: #d1ffc4;
+  margin: 10px 0;
+  padding: 5px;
+}
